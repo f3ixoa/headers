@@ -1,10 +1,20 @@
-.Logo{
-    width: 153;
-    height: 25;
+body{
+    font-family: sans-serif;
+    background-color: blanchedalmond;
+    margin: 0;
+    padding: 0;
+
+}
+header{
+    background-color: white;
+    display: flex;
+    margin-bottom: 35px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 40px;
 }
 ul{
     display: flex;
-    align-items: center;
     gap: 40px;
 }
 .button{
@@ -27,14 +37,13 @@ ul{
     
     
 }
-body{
-    background-color: blanchedalmond;
-}
-header{
-    background-color: white;
-    margin-bottom: 22px;
+.black{
+    background-color: #111928;
+    display: flex;
+    margin-bottom: 35px;
     justify-content: space-between;
-    padding: 12px;
-    margin: 40px;
+    align-items: center;
+    padding: 12px 40px;
 }
+
 
