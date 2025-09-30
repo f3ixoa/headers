@@ -13,20 +13,41 @@ header{
     align-items: center;
     padding: 12px 40px;
 }
+
+.header1{
+    height: 65px;
+}
+
 ul{
     display: flex;
     align-items: center;
     gap: 40px;
+    list-style: none;
+    font-weight: 500;
+    font-family: "Inter";
+    font-size: 14px;
+    
 }
-.button{
+ul li a{
+    text-decoration: none;
+    color: #242424;
+}
+ul li a:hover{
+    color: #5C53E9;
+}
+.ul1 li a{
+    text-decoration: none;
+    color: white;
+}
+.hd1btn{
+    width: 121px;
+    height: 41px;
     border-radius: 8px;
     padding: 12px;
     gap: 10px;
     color:#FFFFFF;
     background-color: black;
-    font-family: Inter;
     font-weight: 600;
-    font-style: Semi Bold;
     font-size: 14px;
     line-height: 100%;
 }
@@ -42,6 +63,7 @@ ul{
     justify-content: space-between;
     align-items: center;
     padding: 12px 40px;
+    height: 80px;
 }
 .search-box{
     display: flex;
@@ -59,7 +81,6 @@ ul{
     align-content: center;
     size: 14px;
 }
-
 .buttons{
     display: flex;
     align-items: center;
@@ -77,10 +98,48 @@ ul{
     border-radius: 6px;
 }
 .Sign-in{
+    width: 66px;
+    height: 40px;
     background-color: #5C53E9;
+    color: #FFFFFF;
     padding: 10px;
     border-radius: 6px;
+    font-weight: 500;
+    font-family: "Inter";
+    font-size: 14px;
+
+}
+.header-block5{
+    display: flex;
+    align-items: center;
+    gap: 50px;
 }
 .search-box2{
-    background-color:  #D6D8DE;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #D6D8DE;
+    border-radius: 10px;
+    padding:12px;
+    width: 500px;
+}
+.search-box input{
+    width: 302px;
+    border: none;
+    outline: none;
+}
+.search-box2 input{
+    width: 430px;
+    border: none;
+    background-color: #111928;
+    outline: none;
+    color: white;
+}
+button{
+    border: none;
+    cursor: pointer;
+}
+.hd3btn{
+    border: none;
+    background-color: #FFFFFF;
 }
